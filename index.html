@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyrylo Kravchenko — Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 80px 40px 60px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1a1a2e;
+      border: 1px solid #4a4af4;
+      color: #7a7af8;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #fff 0%, #7a7af8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #888;
+      max-width: 500px;
+      line-height: 1.6;
+    }
+
+    .cta {
+      margin-top: 36px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: #4a4af4;
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: #6060f8; transform: translateY(-2px); }
+
+    .btn-secondary {
+      border: 1px solid #333;
+      color: #ccc;
+    }
+
+    .btn-secondary:hover { border-color: #555; color: #fff; }
+
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 40px;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 32px;
+      color: #fff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 28px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .card:hover { border-color: #4a4af4; transform: translateY(-4px); }
+
+    .card-icon { font-size: 2rem; margin-bottom: 16px; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: #fff; }
+    .card p { color: #777; font-size: 0.9rem; line-height: 1.6; }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: #141414;
+      border: 1px solid #2a2a2a;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      color: #999;
+    }
+
+    .contact-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links a {
+      color: #7a7af8;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .contact-links a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #444;
+      font-size: 13px;
+      border-top: 1px solid #1a1a1a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Available for work</div>
+    <h1>Kyrylo<br>Kravchenko</h1>
+    <p class="subtitle">Full-stack developer. Building products that work, scale, and look great.</p>
+    <div class="cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-secondary">Get in touch</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <div class="card-icon">🤖</div>
+        <h3>AI Assistant Platform</h3>
+        <p>Personal AI assistant with multi-channel support — Telegram, Discord, web. Deployed on custom infra.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Web App</h3>
+        <p>Fast, modern web application built with Next.js and deployed on Vercel edge network.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Automation Tools</h3>
+        <p>Custom automation scripts and bots to streamline workflows and save time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <h2>Tech Stack</h2>
+    <div class="stack">
+      <span class="tag">JavaScript</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">React</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Python</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Git</span>
+      <span class="tag">Vercel</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-links">
+      <a href="https://github.com/bobretuam">GitHub →</a>
+      <a href="mailto:u2363200056@gmail.com">Email →</a>
+      <a href="https://t.me/retuam">Telegram →</a>
+    </div>
+  </section>
+
+  <footer>
+    Built by Bob 🤖 · Deployed on Vercel
+  </footer>
+
+</body>
+</html>
